@@ -1,10 +1,10 @@
-# Gracias por Visitar la Wiki de GesPac!
+# Gracias por Visitar la Wiki de SmartLab!
 
 ## Retroalimentación de nuestra docente:
 
 * Su número de Grupo asignado es el Nro. 87.
 
-* Analizando las dos propuestas, les aprobamos el proyecto de GESPAC, las dos propuestas enviadas, principalmente de mascotas ya fue presentada, por lo cual en GESPAC, también hay turnero, historias clínicas, entre otros, podrían proponer que sea mas orientado al laboratorio o para muchos laboratorios de análisis clínicos.
+* Analizando las dos propuestas, les aprobamos el proyecto de SmartLab, las dos propuestas enviadas, principalmente de mascotas ya fue presentada, por lo cual en Smartlab, también hay turnero, historias clínicas, entre otros, podrían proponer que sea mas orientado al laboratorio o para muchos laboratorios de análisis clínicos.
 * Recordar que el sitio Institucional es para su empresa/consultora (con Sistema de Gestión de Contenidos).
 * El proyecto aprobado será para un potencial cliente al cual le crearán la App con registro de Usuario  y posterior login con datos exclusivos, y un futuro e-commerce/tienda virtual/ carrito de compra.
 * Siempre teniendo como meta que sea innovador y diferenciador con respecto al mercado para su posterior comercialización.
