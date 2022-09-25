@@ -12,6 +12,8 @@ En este caso se platea realizar lo siguiente para el próximo encuentro:
 * - Definir el mapa de sitio.
 * - Formalizar los roles de cada integrante. 
 
+NOTA: TODOS DEBEN ANOTAR SUS APORTES PARA COMPLETAR EL BACKLOG EN LA PLANILLA. LOS MISMOS DEBEN IR EN ORDEN NUMERICO Y LUEGO SE HARA UNA SELECCION DE LOS MISMOS PARA CONTINUAR CON LA DIVICION DE TAREAS Y ROLES DE CADA INTEGRANTE. 
+
 
 
 -Asistencia grupal de la reunión (8 integrantes): 
