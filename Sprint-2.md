@@ -1,0 +1,1 @@
+aqui dejaremos asentadas las reuniones del sprint 2
