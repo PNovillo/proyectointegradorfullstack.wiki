@@ -1,4 +1,4 @@
-Retrospectiva de Sprint (Retrospective): Reunión del día 12/10
+Retrospectiva de Sprint (Retrospective): Reunión del día 17/10
 En el día de la fecha el equipo se ha reunido para hablar sobre algunas inquietudes o dificultades que están tenido  y también para hacer un balance de lo que se viene trabajando, entre ellos se destaco los siguientes problemas, resoluciones y lo que quedaron pendientes para esta etapa :
 
 * Debemos priorizar el proyecto de SmartLab para esta primera etapa, luego seguiremos con la parte institucional.
@@ -12,7 +12,7 @@ En el día de la fecha el equipo se ha reunido en el horario de 21:30hs para pod
 
 
 
-Scrum Diaria  (Daily Scrum): Reunión del día  01/10
+Scrum Diaria  (Daily Scrum): Reunión del día  26/10
 En el día de la fecha el equipo se ha reunido a las 21:15hs para hacer la exposición de sus aportes interactuando con la de su compañero. 
 Por ejemplo la barra de navegación que se vincule sin problema con la pagina de "mapa de sitio", "ayudad tecnica" y login.
 Y Definimos nuevos horarios de reuniones. 
