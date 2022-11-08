@@ -1,20 +1,21 @@
-Reunión del día 12/10
-En el día de la fecha el equipo se ha reunido durante el día en diferentes horarios, para hablar sobre algunas inquietudes o dificultades que están tenido al completar sus tareas y también para recordar ciertos criterios que como grupo debemos seguir, entre ellos:
+Retrospectiva de Sprint (Retrospective): Reunión del día 12/10
+En el día de la fecha el equipo se ha reunido para hablar sobre algunas inquietudes o dificultades que están tenido  y también para hacer un balance de lo que se viene trabajando, entre ellos se destaco los siguientes problemas, resoluciones y lo que quedaron pendientes para esta etapa :
 
-Debemos priorizar el proyecto de SmartLab para esta primera etapa, luego seguiremos con la parte institucional.
-Debemos utilizar el documento de CSS que la desarrolladora Melisa Garay a compartido.
-Se propone hacer otras micro-reuniones para ayudar a algún compañero que tenga una dificulta para presentar su tarea en el tiempo estimado.
-
-
-Reunión del día 24/10
-En el día de la fecha el equipo se ha reunido en el horario de 21:30hs para poder observar lo que ha hecho cada programador hasta el momento y podes empezar a subir su contenido de manera ordenada a la rama main.
+* Debemos priorizar el proyecto de SmartLab para esta primera etapa, luego seguiremos con la parte institucional.
+* Resolvemos algunos problemas que los desarrolladores plantean que se les presentaron en el camino.
+* Se propone hacer otras micro-reuniones para ayudar a algún compañero que tenga una dificulta para presentar su tarea en el tiempo estimado.
+* Debemos utilizar el documento de CSS que la desarrolladora Melisa Garay a compartido.
 
 
+Scrum Diaria  (Daily Scrum): Reunión del día 24/10
+En el día de la fecha el equipo se ha reunido en el horario de 21:30hs para poder debatir lo que tiene cada programador hasta el momento y podes empezar a subir su contenido de manera ordenada a la rama main.
 
-Reunión del día  01/10
+
+
+Scrum Diaria  (Daily Scrum): Reunión del día  01/10
 En el día de la fecha el equipo se ha reunido a las 21:15hs para hacer la exposición de sus aportes interactuando con la de su compañero. 
 Por ejemplo la barra de navegación que se vincule sin problema con la pagina de "mapa de sitio", "ayudad tecnica" y login.
-Definimos nuevas reuniones para que el trabajo quede finalizado.
+Y Definimos nuevos horarios de reuniones. 
 
 
 
