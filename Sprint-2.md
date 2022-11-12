@@ -1,4 +1,4 @@
-Retrospectiva de Sprint (Retrospective): Reunión del día 01/11
+Retrospectiva de Sprint (Retrospective): Reunión del día 18/10
 En el día de la fecha el equipo se ha reunido para hablar sobre las devoluciones que nos ha brindado nuestro Product Owner(Viviana GUILLEN). 
 Se realiza un analice de la devolución y se planten nuevos objetivos para solucionar los problemas presentados.
 Entre ellos se destaco los siguientes problemas, resoluciones y lo que quedaron pendientes para esta etapa :
@@ -8,7 +8,7 @@ Entre ellos se destaco los siguientes problemas, resoluciones y lo que quedaron 
 * Se crean y realizan nuevas tareas y objetivos para el sprint 2.
 * Se decide la compra de un hostinger. 
 
-Planning: 02/11
+Planning: 20/10
 se procede a realizar las issues necesarias para el sprint, con la correspondiente asignación a los miembros del equipo.
 
 
