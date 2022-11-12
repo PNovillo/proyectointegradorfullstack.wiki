@@ -8,6 +8,8 @@ Entre ellos se destaco los siguientes problemas, resoluciones y lo que quedaron 
 * Se crean y realizan nuevas tareas y objetivos para el sprint 2.
 * Se decide la compra de un hostinger. 
 
+Planning: 02/11
+se procede a realizar las issues necesarias para el sprint, con la correspondiente asignación a los miembros del equipo.
 
 
 Scrum Diaria (Daily Scrum): Reunión del día 04/11
