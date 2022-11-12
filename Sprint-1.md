@@ -8,7 +8,7 @@ En el día de la fecha el equipo se ha reunido para hablar sobre algunas inquiet
 
 Planning: 18/10
 se procede a realizar las issues necesarias para el sprint, con la correspondiente asignación a los miembros del equipo.
-
+Se decide generar un html por cada sección de la página, co su correspodniente css. Además, se pone en consideración la posibilidad de usar bootstrap.
 
 
 Scrum Diaria  (Daily Scrum): Reunión del día 24/10
