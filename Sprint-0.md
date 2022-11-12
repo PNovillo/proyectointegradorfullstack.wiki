@@ -42,4 +42,4 @@ Scrum Diaria (Daily Scrum):Reunión del día 03/10
 En el día de la fecha el equipo se ha reunido a las 21:20hs para debatir el estilo de diseño y proceso que se esta llevando adelante con el proyecto. Haciendo énfasis en los lenguajes HTML y CCS, compartiendo también otros diseños, páginas web e ideas originales del equipo para avanzar con el proyecto.
 
 
-Revisión de Sprint (Review Meeting): En el día de la fecha 14/10 se hace una revisión del proyecto, en el que cada desarrollador presenta su aporte y si el mismo se llego a cumplir en el tiempo estimado que se proyecto.
+Revisión de Sprint (Review Meeting): En el día de la fecha 03/10 se hace una revisión del proyecto, en el que cada desarrollador presenta su aporte y si el mismo se llego a cumplir en el tiempo estimado que se proyecto.
