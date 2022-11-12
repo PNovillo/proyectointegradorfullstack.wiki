@@ -6,6 +6,10 @@ En el día de la fecha el equipo se ha reunido para hablar sobre algunas inquiet
 * Se propone hacer otras micro-reuniones para ayudar a algún compañero que tenga una dificulta para presentar su tarea en el tiempo estimado.
 * Debemos utilizar el documento de CSS que la desarrolladora Melisa Garay a compartido.
 
+Planning: 18/10
+se procede a realizar las issues necesarias para el sprint, con la correspondiente asignación a los miembros del equipo.
+
+
 
 Scrum Diaria  (Daily Scrum): Reunión del día 24/10
 En el día de la fecha el equipo se ha reunido en el horario de 21:30hs para poder debatir lo que tiene cada programador hasta el momento y podes empezar a subir su contenido de manera ordenada a la rama main.
