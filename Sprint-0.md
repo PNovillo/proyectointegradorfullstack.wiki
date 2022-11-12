@@ -38,7 +38,7 @@ En el día de la fecha, el equipo n°87 se ha reunido en distintos equipos y hor
 * Se define mapa de sitio.
 
 
-Scrum Diaria (Daily Scrum):Reunión del día 03/10
+Scrum Diaria (Daily Scrum):Reunión del día 01/10
 En el día de la fecha el equipo se ha reunido a las 21:20hs para debatir el estilo de diseño y proceso que se esta llevando adelante con el proyecto. Haciendo énfasis en los lenguajes HTML y CCS, compartiendo también otros diseños, páginas web e ideas originales del equipo para avanzar con el proyecto.
 
 
