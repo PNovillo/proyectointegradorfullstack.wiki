@@ -19,3 +19,4 @@ En el día de la fecha el equipo se ha reunido a las 21:15hs para compartir los 
 
 Scrum Diaria (Daily Scrum): Reunión del día 07/11
 En el día de la fecha el equipo se ha reunido a las 21hs para hablar sobre los avances e inquietudes del segundo sprint en especial la utilización de wordpress.
+
