@@ -21,3 +21,4 @@ Scrum Diaria (Daily Scrum): Reunión del día 07/11
 En el día de la fecha el equipo se ha reunido a las 21hs para hablar sobre los avances e inquietudes del segundo sprint en especial la utilización de wordpress.
 
 Revisión de Sprint (Review Meeting): 14/11
+El equipo se reúne para verificar que todos hayamos podido cumplir con lo acordado. Una vez confirmado que todas las actividades fueron realizadas, se procede a verificar que todas las issues se encuentren finalizadas. Se sube el video con lo trabajo.
